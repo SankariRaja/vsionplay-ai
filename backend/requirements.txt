@@ -1,0 +1,11 @@
+flask
+flask-cors
+werkzeug
+ultralytics
+opencv-python-headless
+numpy
+scikit-learn
+matplotlib
+scipy
+pandas
+

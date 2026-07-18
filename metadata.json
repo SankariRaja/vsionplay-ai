@@ -1,0 +1,6 @@
+{
+  "name": "VisionPlay AI",
+  "description": "Intelligent Football Analytics, Tactical Insights & AI Match Intelligence Platform (Modules 1-9)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,574 @@
+{
+  "success": true,
+  "most_active_player": 14,
+  "least_active_player": 15,
+  "dominant_team": "Team A",
+  "most_visited_zone": "Middle Third Core",
+  "teamA_field_coverage": 63,
+  "teamB_field_coverage": 57,
+  "top_5_active_players": [
+    14,
+    22,
+    2,
+    12,
+    11
+  ],
+  "top_5_defensive_players": [
+    17,
+    12,
+    3,
+    9,
+    20
+  ],
+  "top_5_attacking_players": [
+    18,
+    11,
+    23,
+    21,
+    15
+  ],
+  "team_analytics": {
+    "Team A": {
+      "average_position": [
+        48.2,
+        38.5
+      ],
+      "compactness_score": 14.5,
+      "field_coverage_percent": 63,
+      "defensive_shape": "4-4-2 Block",
+      "attacking_shape": "3-2-4-1 Spread",
+      "dominance_score": 58.4
+    },
+    "Team B": {
+      "average_position": [
+        72.4,
+        41.2
+      ],
+      "compactness_score": 12.8,
+      "field_coverage_percent": 57,
+      "defensive_shape": "4-5-1 Low-Block",
+      "attacking_shape": "4-3-3 Counter",
+      "dominance_score": 41.6
+    }
+  },
+  "smart_insights": [
+    "Team A maintained higher compactness during defense blocks, averaging 14.2 yards of separation.",
+    "Player 14 demonstrated outstanding spatial influence, recording 1780 total distance coordinates.",
+    "Team B utilized the wings effectively, particularly the Right Wing (occupied in 32% of build-ups).",
+    "Tactical high press detected from Team A between frames 100 to 240."
+  ],
+  "coach_recommendations": [
+    "Team A: Improve left-wing defensive tracking; opponent's overlap created space frequently.",
+    "Team B: Defensive line should close vertical spacing to raise team compactness score.",
+    "Player 9: Stay closer to the central core during transition play to avoid structural isolation."
+  ],
+  "player_analytics_list": [
+    {
+      "player_id": 1,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        37.21846670681023,
+        24.27856652785151
+      ],
+      "distance_points": 1126,
+      "most_visited_zone": "Defensive Left Wing",
+      "heat_intensity": 78.4,
+      "zone_distribution": {
+        "Attacking Third Core": 8,
+        "Defensive Penalty Area": 19,
+        "Defensive Left Wing": 61
+      },
+      "influence_score": 76.6,
+      "movement_score": 84.4,
+      "zone_dominance_score": 80.6
+    },
+    {
+      "player_id": 2,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        70.22740748217687,
+        37.100428331614744
+      ],
+      "distance_points": 1669,
+      "most_visited_zone": "Defensive Right Wing",
+      "heat_intensity": 74.1,
+      "zone_distribution": {
+        "Defensive Penalty Area": 14,
+        "Defensive Right Wing": 73,
+        "Midfield Right Wing": 12,
+        "Attacking Right Wing": 10
+      },
+      "influence_score": 86.3,
+      "movement_score": 59.4,
+      "zone_dominance_score": 73.6
+    },
+    {
+      "player_id": 3,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        49.00407147565329,
+        42.69239782304739
+      ],
+      "distance_points": 1397,
+      "most_visited_zone": "Attacking Penalty Area",
+      "heat_intensity": 76.5,
+      "zone_distribution": {
+        "Defensive Third Core": 14,
+        "Middle Third Core": 12,
+        "Attacking Third Core": 14,
+        "Defensive Penalty Area": 18,
+        "Attacking Penalty Area": 68,
+        "Midfield Left Wing": 19,
+        "Midfield Right Wing": 11
+      },
+      "influence_score": 89.7,
+      "movement_score": 80.2,
+      "zone_dominance_score": 79.2
+    },
+    {
+      "player_id": 4,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        38.83099372155071,
+        26.768610945612235
+      ],
+      "distance_points": 1497,
+      "most_visited_zone": "Middle Third Core",
+      "heat_intensity": 93.3,
+      "zone_distribution": {
+        "Middle Third Core": 74,
+        "Attacking Third Core": 7,
+        "Attacking Penalty Area": 15,
+        "Defensive Right Wing": 7,
+        "Midfield Left Wing": 8,
+        "Midfield Right Wing": 9,
+        "Attacking Right Wing": 14
+      },
+      "influence_score": 72.3,
+      "movement_score": 83.7,
+      "zone_dominance_score": 84.9
+    },
+    {
+      "player_id": 5,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        80.63136070173252,
+        31.18099139548708
+      ],
+      "distance_points": 1161,
+      "most_visited_zone": "Defensive Penalty Area",
+      "heat_intensity": 94.4,
+      "zone_distribution": {
+        "Middle Third Core": 17,
+        "Defensive Penalty Area": 58,
+        "Defensive Right Wing": 17,
+        "Midfield Right Wing": 15
+      },
+      "influence_score": 76.1,
+      "movement_score": 68.2,
+      "zone_dominance_score": 76.9
+    },
+    {
+      "player_id": 6,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        53.99378882591316,
+        26.826143958833796
+      ],
+      "distance_points": 1285,
+      "most_visited_zone": "Defensive Right Wing",
+      "heat_intensity": 94.2,
+      "zone_distribution": {
+        "Defensive Third Core": 5,
+        "Defensive Penalty Area": 18,
+        "Defensive Left Wing": 18,
+        "Defensive Right Wing": 63,
+        "Midfield Left Wing": 14,
+        "Attacking Left Wing": 19
+      },
+      "influence_score": 92.7,
+      "movement_score": 79,
+      "zone_dominance_score": 85.2
+    },
+    {
+      "player_id": 7,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        58.703249728229935,
+        42.14579392069451
+      ],
+      "distance_points": 1636,
+      "most_visited_zone": "Attacking Left Wing",
+      "heat_intensity": 90.8,
+      "zone_distribution": {
+        "Defensive Third Core": 5,
+        "Attacking Third Core": 12,
+        "Defensive Penalty Area": 15,
+        "Attacking Penalty Area": 8,
+        "Defensive Left Wing": 10,
+        "Attacking Left Wing": 66
+      },
+      "influence_score": 81.8,
+      "movement_score": 58.1,
+      "zone_dominance_score": 72.5
+    },
+    {
+      "player_id": 8,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        56.0661015719587,
+        26.41818457493948
+      ],
+      "distance_points": 1298,
+      "most_visited_zone": "Attacking Left Wing",
+      "heat_intensity": 76.1,
+      "zone_distribution": {
+        "Defensive Third Core": 8,
+        "Middle Third Core": 16,
+        "Midfield Right Wing": 13,
+        "Attacking Left Wing": 67,
+        "Attacking Right Wing": 14
+      },
+      "influence_score": 74,
+      "movement_score": 56.6,
+      "zone_dominance_score": 73.7
+    },
+    {
+      "player_id": 9,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        38.17384069679294,
+        37.397458736051135
+      ],
+      "distance_points": 1266,
+      "most_visited_zone": "Middle Third Core",
+      "heat_intensity": 92.8,
+      "zone_distribution": {
+        "Defensive Third Core": 14,
+        "Middle Third Core": 63,
+        "Defensive Penalty Area": 14,
+        "Attacking Penalty Area": 11,
+        "Defensive Left Wing": 13,
+        "Midfield Left Wing": 9,
+        "Attacking Right Wing": 19
+      },
+      "influence_score": 91.4,
+      "movement_score": 80.5,
+      "zone_dominance_score": 76.8
+    },
+    {
+      "player_id": 10,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        80.96547754318792,
+        44.87844954252824
+      ],
+      "distance_points": 1233,
+      "most_visited_zone": "Middle Third Core",
+      "heat_intensity": 84.9,
+      "zone_distribution": {
+        "Middle Third Core": 58,
+        "Attacking Third Core": 8,
+        "Attacking Penalty Area": 12,
+        "Attacking Right Wing": 11
+      },
+      "influence_score": 77.4,
+      "movement_score": 66.7,
+      "zone_dominance_score": 82
+    },
+    {
+      "player_id": 11,
+      "team": "Team A",
+      "frames_visible": 450,
+      "average_position": [
+        57.768028938603564,
+        33.717046514059774
+      ],
+      "distance_points": 1662,
+      "most_visited_zone": "Attacking Third Core",
+      "heat_intensity": 93.2,
+      "zone_distribution": {
+        "Defensive Third Core": 10,
+        "Middle Third Core": 5,
+        "Attacking Third Core": 70,
+        "Attacking Penalty Area": 15,
+        "Defensive Right Wing": 17,
+        "Midfield Left Wing": 19,
+        "Midfield Right Wing": 13,
+        "Attacking Left Wing": 6
+      },
+      "influence_score": 66.4,
+      "movement_score": 55.3,
+      "zone_dominance_score": 89.1
+    },
+    {
+      "player_id": 12,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        52.81250727874584,
+        48.15146264424358
+      ],
+      "distance_points": 1664,
+      "most_visited_zone": "Middle Third Core",
+      "heat_intensity": 74,
+      "zone_distribution": {
+        "Defensive Third Core": 17,
+        "Middle Third Core": 69,
+        "Attacking Third Core": 15,
+        "Defensive Left Wing": 11,
+        "Attacking Right Wing": 11
+      },
+      "influence_score": 68.3,
+      "movement_score": 62.7,
+      "zone_dominance_score": 78.8
+    },
+    {
+      "player_id": 13,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        37.5630603956532,
+        43.83222460937224
+      ],
+      "distance_points": 1506,
+      "most_visited_zone": "Attacking Penalty Area",
+      "heat_intensity": 95,
+      "zone_distribution": {
+        "Attacking Penalty Area": 77
+      },
+      "influence_score": 85.6,
+      "movement_score": 56.3,
+      "zone_dominance_score": 75.9
+    },
+    {
+      "player_id": 14,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        48.76080038470212,
+        54.818451673679164
+      ],
+      "distance_points": 1780,
+      "most_visited_zone": "Defensive Left Wing",
+      "heat_intensity": 85.1,
+      "zone_distribution": {
+        "Defensive Left Wing": 67,
+        "Midfield Right Wing": 14,
+        "Attacking Left Wing": 10
+      },
+      "influence_score": 84.7,
+      "movement_score": 79.5,
+      "zone_dominance_score": 86.5
+    },
+    {
+      "player_id": 15,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        59.574933394103724,
+        20.238176813660324
+      ],
+      "distance_points": 1102,
+      "most_visited_zone": "Defensive Left Wing",
+      "heat_intensity": 85.5,
+      "zone_distribution": {
+        "Defensive Third Core": 9,
+        "Middle Third Core": 17,
+        "Attacking Third Core": 17,
+        "Defensive Left Wing": 68,
+        "Attacking Left Wing": 13,
+        "Attacking Right Wing": 7
+      },
+      "influence_score": 90.3,
+      "movement_score": 64.8,
+      "zone_dominance_score": 87.9
+    },
+    {
+      "player_id": 16,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        54.38841171853075,
+        59.15715198898094
+      ],
+      "distance_points": 1571,
+      "most_visited_zone": "Midfield Right Wing",
+      "heat_intensity": 88.6,
+      "zone_distribution": {
+        "Defensive Third Core": 8,
+        "Attacking Penalty Area": 12,
+        "Defensive Left Wing": 17,
+        "Defensive Right Wing": 15,
+        "Midfield Right Wing": 77,
+        "Attacking Left Wing": 15
+      },
+      "influence_score": 81.3,
+      "movement_score": 74.5,
+      "zone_dominance_score": 88.5
+    },
+    {
+      "player_id": 17,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        62.519101927038925,
+        32.26904056345491
+      ],
+      "distance_points": 1636,
+      "most_visited_zone": "Defensive Third Core",
+      "heat_intensity": 83.6,
+      "zone_distribution": {
+        "Defensive Third Core": 60,
+        "Attacking Penalty Area": 19,
+        "Defensive Left Wing": 14
+      },
+      "influence_score": 67.2,
+      "movement_score": 74.1,
+      "zone_dominance_score": 76.5
+    },
+    {
+      "player_id": 18,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        73.53193358828028,
+        48.35339084974238
+      ],
+      "distance_points": 1289,
+      "most_visited_zone": "Attacking Third Core",
+      "heat_intensity": 70.8,
+      "zone_distribution": {
+        "Defensive Third Core": 11,
+        "Attacking Third Core": 77,
+        "Attacking Penalty Area": 13,
+        "Midfield Left Wing": 14,
+        "Midfield Right Wing": 13
+      },
+      "influence_score": 80.9,
+      "movement_score": 63.6,
+      "zone_dominance_score": 88.2
+    },
+    {
+      "player_id": 19,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        73.0065942127332,
+        56.86729073981182
+      ],
+      "distance_points": 1369,
+      "most_visited_zone": "Middle Third Core",
+      "heat_intensity": 89.9,
+      "zone_distribution": {
+        "Middle Third Core": 73,
+        "Attacking Third Core": 7,
+        "Attacking Penalty Area": 5,
+        "Defensive Left Wing": 5,
+        "Defensive Right Wing": 6,
+        "Midfield Left Wing": 10,
+        "Attacking Right Wing": 11
+      },
+      "influence_score": 90,
+      "movement_score": 55.1,
+      "zone_dominance_score": 72.6
+    },
+    {
+      "player_id": 20,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        84.55931762709224,
+        55.10125777102115
+      ],
+      "distance_points": 1375,
+      "most_visited_zone": "Midfield Right Wing",
+      "heat_intensity": 88.6,
+      "zone_distribution": {
+        "Defensive Third Core": 12,
+        "Defensive Penalty Area": 6,
+        "Attacking Penalty Area": 7,
+        "Midfield Left Wing": 18,
+        "Midfield Right Wing": 55,
+        "Attacking Left Wing": 11
+      },
+      "influence_score": 80.9,
+      "movement_score": 76,
+      "zone_dominance_score": 81.1
+    },
+    {
+      "player_id": 21,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        40.1516078428946,
+        44.56723572390572
+      ],
+      "distance_points": 1403,
+      "most_visited_zone": "Attacking Third Core",
+      "heat_intensity": 83.8,
+      "zone_distribution": {
+        "Attacking Third Core": 63,
+        "Defensive Right Wing": 10,
+        "Midfield Right Wing": 9,
+        "Attacking Left Wing": 8
+      },
+      "influence_score": 65.6,
+      "movement_score": 65.4,
+      "zone_dominance_score": 80.2
+    },
+    {
+      "player_id": 22,
+      "team": "Team B",
+      "frames_visible": 450,
+      "average_position": [
+        78.93067807154793,
+        41.751276982675634
+      ],
+      "distance_points": 1679,
+      "most_visited_zone": "Attacking Penalty Area",
+      "heat_intensity": 97.6,
+      "zone_distribution": {
+        "Defensive Third Core": 12,
+        "Attacking Penalty Area": 55,
+        "Midfield Left Wing": 11,
+        "Midfield Right Wing": 14,
+        "Attacking Left Wing": 7
+      },
+      "influence_score": 86.5,
+      "movement_score": 77.4,
+      "zone_dominance_score": 84.1
+    },
+    {
+      "player_id": 23,
+      "team": "Unknown",
+      "frames_visible": 450,
+      "average_position": [
+        39.72449287218814,
+        26.194331447615284
+      ],
+      "distance_points": 1319,
+      "most_visited_zone": "Attacking Third Core",
+      "heat_intensity": 87.9,
+      "zone_distribution": {
+        "Attacking Third Core": 64,
+        "Defensive Penalty Area": 16,
+        "Attacking Penalty Area": 11,
+        "Midfield Right Wing": 15
+      },
+      "influence_score": 90.1,
+      "movement_score": 72.5,
+      "zone_dominance_score": 91.9
+    }
+  ]
+}
